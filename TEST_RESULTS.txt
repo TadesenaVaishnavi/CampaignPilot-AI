@@ -1,0 +1,46 @@
+
+> campaignpilot-ai@1.0.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: valid brief and invalid duration/budget
+ok 1 - valid brief and invalid duration/budget
+  ---
+  duration_ms: 23.309238
+  type: 'test'
+  ...
+# Subtest: exact currency allocation, zero budget and invalid day
+ok 2 - exact currency allocation, zero budget and invalid day
+  ---
+  duration_ms: 1.159688
+  type: 'test'
+  ...
+# Subtest: Gemini request contract with mocked provider
+ok 3 - Gemini request contract with mocked provider
+  ---
+  duration_ms: 3.049215
+  type: 'test'
+  ...
+# Subtest: missing key and provider quota error
+ok 4 - missing key and provider quota error
+  ---
+  duration_ms: 0.658963
+  type: 'test'
+  ...
+# Subtest: HTTP routes and validation
+ok 5 - HTTP routes and validation
+  ---
+  duration_ms: 47.77637
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 250.3945
+
+Browser check: blocked by environment administrator policy; no browser end-to-end pass claimed. Live Gemini and hosting not tested (no credentials).
